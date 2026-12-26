@@ -1,0 +1,20 @@
+# Build output
+/target
+*.exe
+*.pdb
+*.zip
+*.dSYM/
+
+# Test / run artifacts
+stealer_output/
+*.log
+
+# Local reference (Akemi source)
+Akemi-3.1/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
